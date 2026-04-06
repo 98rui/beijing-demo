@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>北京城市介绍</title>
+  <meta name="description" content="一个适合部署到 GitHub Pages 的北京介绍静态前端 Demo。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Beijing Demo</div>
+      <div class="nav-links">
+        <a href="#highlights">看点</a>
+        <a href="#route">路线</a>
+        <a href="#season">季节</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">首都印象</p>
+      <h1>北京，一座把古都气质和现代节奏叠在一起的城市</h1>
+      <p class="hero-text">
+        从故宫红墙到国贸天际线，从胡同烟火到大型展馆，北京适合第一次认识中国，也适合反复再来。
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#highlights">快速浏览</a>
+        <a class="button secondary" href="#deploy">部署说明</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats">
+      <article class="stat-card">
+        <span class="stat-value">3000+</span>
+        <span class="stat-label">年建城史沉淀</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-value">7</span>
+        <span class="stat-label">处世界文化遗产</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-value">4</span>
+        <span class="stat-label">季分明，体验不同</span>
+      </article>
+    </section>
+
+    <section class="section" id="highlights">
+      <div class="section-heading">
+        <p class="eyebrow">城市看点</p>
+        <h2>第一次做北京介绍页，可以先讲这三件事</h2>
+      </div>
+
+      <div class="grid cards">
+        <article class="info-card">
+          <h3>历史层次很厚</h3>
+          <p>故宫、天坛、颐和园和长城让北京具备非常强的历史识别度，适合做“文化城市”主题展示。</p>
+        </article>
+        <article class="info-card">
+          <h3>现代感也很强</h3>
+          <p>CBD、798、国家大剧院、首钢园等空间，让页面内容不会只停留在“古都”印象。</p>
+        </article>
+        <article class="info-card">
+          <h3>生活方式很丰富</h3>
+          <p>胡同散步、看展、吃铜锅涮肉、逛夜景、骑行公园，都能让这个 Demo 看起来更真实。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skyline">
+      <div class="section-heading">
+        <p class="eyebrow">推荐地标</p>
+        <h2>适合放在首页的 4 个北京关键词</h2>
+      </div>
+
+      <div class="grid landmarks">
+        <article class="landmark-card">
+          <span class="tag">文化</span>
+          <h3>故宫</h3>
+          <p>最能代表北京古都气质，视觉识别强，适合做首页主图主题。</p>
+        </article>
+        <article class="landmark-card">
+          <span class="tag">城市</span>
+          <h3>国贸 CBD</h3>
+          <p>展示国际化与现代办公区，让页面平衡传统和现代。</p>
+        </article>
+        <article class="landmark-card">
+          <span class="tag">艺术</span>
+          <h3>798 艺术区</h3>
+          <p>适合年轻化表达，也适合在前端页面里加入更潮的视觉内容。</p>
+        </article>
+        <article class="landmark-card">
+          <span class="tag">自然</span>
+          <h3>八达岭长城</h3>
+          <p>有“到北京必须打卡”的辨识度，适合做旅行路线的终点。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="route">
+      <div class="section-heading">
+        <p class="eyebrow">一日路线</p>
+        <h2>如果只有一天，可以这样认识北京</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="time">08:30</span>
+          <div>
+            <h3>天安门周边</h3>
+            <p>从城市中轴线开始，建立对北京空间结构的第一印象。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="time">11:00</span>
+          <div>
+            <h3>故宫或景山</h3>
+            <p>中午前后适合看古建筑细节，站在景山还能俯瞰故宫全景。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="time">15:00</span>
+          <div>
+            <h3>胡同漫步</h3>
+            <p>去什刹海、南锣鼓巷一带，体验更有生活感的一面。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="time">19:00</span>
+          <div>
+            <h3>夜景与晚餐</h3>
+            <p>在三里屯、国贸或亮马河结束一天，北京的现代夜色会把氛围补全。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section season-panel" id="season">
+      <div class="section-heading">
+        <p class="eyebrow">交互示例</p>
+        <h2>点一下，看看不同季节的北京适合怎么玩</h2>
+      </div>
+
+      <div class="season-controls" aria-label="季节切换">
+        <button class="season-button active" data-season="spring">春天</button>
+        <button class="season-button" data-season="summer">夏天</button>
+        <button class="season-button" data-season="autumn">秋天</button>
+        <button class="season-button" data-season="winter">冬天</button>
+      </div>
+
+      <article class="season-card" id="season-card">
+        <span class="season-kicker">当前推荐</span>
+        <h3 id="season-title">春天适合去玉渊潭和颐和园</h3>
+        <p id="season-description">
+          春季气温回升，花期丰富，适合做“城市公园 + 古典园林”的轻松路线。
+        </p>
+      </article>
+    </section>
+
+    <section class="section deploy" id="deploy">
+      <div class="section-heading">
+        <p class="eyebrow">部署目标</p>
+        <h2>这个 Demo 就是为 GitHub Pages 准备的</h2>
+      </div>
+
+      <div class="deploy-box">
+        <p>这是一个纯静态网站，只用到了 HTML、CSS、JavaScript。</p>
+        <p>不需要安装 Node.js，也不需要打包，上传到 GitHub 仓库后就能发布。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Simple front-end demo for GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
